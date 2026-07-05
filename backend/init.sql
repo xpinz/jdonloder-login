@@ -6,7 +6,7 @@
 -- ═══════════════════════════════════════════════════════
 
 -- Create database (run separately as superuser if needed):
--- CREATE DATABASE jdonloder_auth;
+ CREATE DATABASE jdonloder_auth;
 
 -- ─── Users table ────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS users (
